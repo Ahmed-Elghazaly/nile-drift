@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-artifact
+coverage
+test-results
+playwright-report
+*.log
+.DS_Store
+.venv
+work
+__pycache__

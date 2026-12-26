@@ -1,0 +1,442 @@
+{
+ "summary": {
+  "all": {
+   "drifters": 27,
+   "ran_aground": 7,
+   "stayed_at_sea_30d": 12,
+   "record_ended_early": 8,
+   "model_share_beached_where_real_ran_aground": 0.8628571428571429,
+   "model_share_beached_where_real_stayed_at_sea": 0.7216666666666667,
+   "model_top_coast_matches_real": 6
+  },
+  "undrogued": {
+   "drifters": 6,
+   "ran_aground": 4,
+   "stayed_at_sea_30d": 1,
+   "record_ended_early": 1,
+   "model_share_beached_where_real_ran_aground": 0.9149999999999999,
+   "model_share_beached_where_real_stayed_at_sea": 0.86,
+   "model_top_coast_matches_real": 4
+  },
+  "drogued": {
+   "drifters": 21,
+   "ran_aground": 3,
+   "stayed_at_sea_30d": 11,
+   "record_ended_early": 7,
+   "model_share_beached_where_real_ran_aground": 0.7933333333333333,
+   "model_share_beached_where_real_stayed_at_sea": 0.709090909090909,
+   "model_top_coast_matches_real": 2
+  }
+ },
+ "drifters": [
+  {
+   "id": 59755,
+   "start": "2006-04-20 07:00",
+   "lon": 29.541,
+   "lat": 31.55,
+   "undrogued": false,
+   "record_days": 5.9,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.7,
+   "model_coasts": {
+    "Egypt": 0.7
+   }
+  },
+  {
+   "id": 59759,
+   "start": "2005-12-27 18:00",
+   "lon": 29.506,
+   "lat": 31.265,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.7,
+   "model_coasts": {
+    "Egypt": 0.7
+   }
+  },
+  {
+   "id": 59760,
+   "start": "2006-04-11 15:00",
+   "lon": 31.998,
+   "lat": 31.898,
+   "undrogued": true,
+   "record_days": 2.8,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.8,
+   "model_coasts": {
+    "Egypt": 0.56,
+    "Israel": 0.14,
+    "Palestine": 0.08,
+    "Lebanon": 0.02
+   }
+  },
+  {
+   "id": 59762,
+   "start": "2006-02-15 13:00",
+   "lon": 29.519,
+   "lat": 31.419,
+   "undrogued": false,
+   "record_days": 13.5,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.44,
+   "model_coasts": {
+    "Egypt": 0.42,
+    "Israel": 0.02
+   }
+  },
+  {
+   "id": 70250,
+   "start": "2007-04-08 17:00",
+   "lon": 31.693,
+   "lat": 31.898,
+   "undrogued": false,
+   "record_days": 6.7,
+   "real_ran_aground_within_30d": true,
+   "real_coast": null,
+   "model_beached_within_30d": 0.74,
+   "model_coasts": {
+    "Egypt": 0.7,
+    "Israel": 0.02,
+    "Palestine": 0.02
+   }
+  },
+  {
+   "id": 70252,
+   "start": "2006-11-27 12:00",
+   "lon": 31.735,
+   "lat": 31.897,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.64,
+   "model_coasts": {
+    "Egypt": 0.62,
+    "Israel": 0.02
+   }
+  },
+  {
+   "id": 2659763,
+   "start": "2005-11-24 18:00",
+   "lon": 29.518,
+   "lat": 31.207,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.72,
+   "model_coasts": {
+    "Egypt": 0.72
+   }
+  },
+  {
+   "id": 2659764,
+   "start": "2005-12-07 18:00",
+   "lon": 29.501,
+   "lat": 31.56,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.7,
+   "model_coasts": {
+    "Egypt": 0.7
+   }
+  },
+  {
+   "id": 2659765,
+   "start": "2005-12-24 10:00",
+   "lon": 29.508,
+   "lat": 31.097,
+   "undrogued": true,
+   "record_days": 0.2,
+   "real_ran_aground_within_30d": true,
+   "real_coast": "Egypt",
+   "model_beached_within_30d": 0.98,
+   "model_coasts": {
+    "Egypt": 0.98
+   }
+  },
+  {
+   "id": 300234062834800,
+   "start": "2015-11-27 09:00",
+   "lon": 32.22,
+   "lat": 31.854,
+   "undrogued": false,
+   "record_days": 18.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.64,
+   "model_coasts": {
+    "Egypt": 0.46,
+    "Israel": 0.16,
+    "Palestine": 0.02
+   }
+  },
+  {
+   "id": 300234062835700,
+   "start": "2015-11-29 19:00",
+   "lon": 32.524,
+   "lat": 31.893,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.72,
+   "model_coasts": {
+    "Egypt": 0.52,
+    "Israel": 0.18,
+    "Palestine": 0.02
+   }
+  },
+  {
+   "id": 300234062835790,
+   "start": "2015-12-03 23:00",
+   "lon": 32.584,
+   "lat": 31.9,
+   "undrogued": false,
+   "record_days": 9.3,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.52,
+   "model_coasts": {
+    "Egypt": 0.38,
+    "Israel": 0.08,
+    "Lebanon": 0.04,
+    "Palestine": 0.02
+   }
+  },
+  {
+   "id": 300234063465680,
+   "start": "2017-02-20 16:00",
+   "lon": 32.474,
+   "lat": 31.9,
+   "undrogued": false,
+   "record_days": 7.2,
+   "real_ran_aground_within_30d": true,
+   "real_coast": "Egypt",
+   "model_beached_within_30d": 0.78,
+   "model_coasts": {
+    "Egypt": 0.58,
+    "Israel": 0.18,
+    "Lebanon": 0.02
+   }
+  },
+  {
+   "id": 300234063465930,
+   "start": "2017-12-03 02:00",
+   "lon": 32.596,
+   "lat": 31.619,
+   "undrogued": true,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.86,
+   "model_coasts": {
+    "Egypt": 0.76,
+    "Israel": 0.06,
+    "Palestine": 0.04
+   }
+  },
+  {
+   "id": 300234063567180,
+   "start": "2017-03-10 21:00",
+   "lon": 32.599,
+   "lat": 31.861,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.7,
+   "model_coasts": {
+    "Egypt": 0.36,
+    "Israel": 0.24,
+    "Palestine": 0.1
+   }
+  },
+  {
+   "id": 300234065413830,
+   "start": "2018-04-26 15:00",
+   "lon": 29.507,
+   "lat": 31.015,
+   "undrogued": true,
+   "record_days": 0.4,
+   "real_ran_aground_within_30d": true,
+   "real_coast": "Egypt",
+   "model_beached_within_30d": 0.96,
+   "model_coasts": {
+    "Egypt": 0.96
+   }
+  },
+  {
+   "id": 300234065511330,
+   "start": "2020-04-26 00:00",
+   "lon": 29.518,
+   "lat": 31.716,
+   "undrogued": true,
+   "record_days": 10.4,
+   "real_ran_aground_within_30d": true,
+   "real_coast": "Egypt",
+   "model_beached_within_30d": 0.84,
+   "model_coasts": {
+    "Egypt": 0.84
+   }
+  },
+  {
+   "id": 300234065616860,
+   "start": "2018-12-02 13:00",
+   "lon": 29.506,
+   "lat": 31.437,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.7,
+   "model_coasts": {
+    "Egypt": 0.62,
+    "Israel": 0.06,
+    "Lebanon": 0.02
+   }
+  },
+  {
+   "id": 300234065617120,
+   "start": "2018-12-06 05:00",
+   "lon": 29.509,
+   "lat": 31.355,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.74,
+   "model_coasts": {
+    "Egypt": 0.72,
+    "Israel": 0.02
+   }
+  },
+  {
+   "id": 300234065617130,
+   "start": "2018-12-25 23:00",
+   "lon": 29.515,
+   "lat": 31.678,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.58,
+   "model_coasts": {
+    "Egypt": 0.46,
+    "Israel": 0.06,
+    "Palestine": 0.06
+   }
+  },
+  {
+   "id": 300234065618270,
+   "start": "2020-08-17 00:00",
+   "lon": 29.503,
+   "lat": 31.1,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.94,
+   "model_coasts": {
+    "Egypt": 0.94
+   }
+  },
+  {
+   "id": 300234065618280,
+   "start": "2020-05-21 17:00",
+   "lon": 32.39,
+   "lat": 31.898,
+   "undrogued": false,
+   "record_days": 30.0,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.66,
+   "model_coasts": {
+    "Egypt": 0.58,
+    "Palestine": 0.06,
+    "Israel": 0.02
+   }
+  },
+  {
+   "id": 300234065706470,
+   "start": "2020-04-06 10:00",
+   "lon": 29.507,
+   "lat": 31.198,
+   "undrogued": false,
+   "record_days": 2.5,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.8,
+   "model_coasts": {
+    "Egypt": 0.8
+   }
+  },
+  {
+   "id": 300234065706480,
+   "start": "2020-06-20 16:00",
+   "lon": 31.516,
+   "lat": 31.896,
+   "undrogued": true,
+   "record_days": 11.6,
+   "real_ran_aground_within_30d": true,
+   "real_coast": "Egypt",
+   "model_beached_within_30d": 0.88,
+   "model_coasts": {
+    "Egypt": 0.6,
+    "Israel": 0.18,
+    "Palestine": 0.06,
+    "Lebanon": 0.04
+   }
+  },
+  {
+   "id": 300234068340250,
+   "start": "2021-02-15 00:00",
+   "lon": 29.515,
+   "lat": 31.32,
+   "undrogued": false,
+   "record_days": 3.0,
+   "real_ran_aground_within_30d": true,
+   "real_coast": "Egypt",
+   "model_beached_within_30d": 0.86,
+   "model_coasts": {
+    "Egypt": 0.86
+   }
+  },
+  {
+   "id": 300234068340450,
+   "start": "2021-02-09 08:00",
+   "lon": 29.506,
+   "lat": 31.366,
+   "undrogued": false,
+   "record_days": 4.8,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.82,
+   "model_coasts": {
+    "Egypt": 0.82
+   }
+  },
+  {
+   "id": 300234068340550,
+   "start": "2021-02-16 17:00",
+   "lon": 29.505,
+   "lat": 31.444,
+   "undrogued": false,
+   "record_days": 11.3,
+   "real_ran_aground_within_30d": false,
+   "real_coast": null,
+   "model_beached_within_30d": 0.7,
+   "model_coasts": {
+    "Egypt": 0.66,
+    "Israel": 0.04
+   }
+  }
+ ]
+}

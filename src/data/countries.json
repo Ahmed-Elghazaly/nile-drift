@@ -1,0 +1,194 @@
+[
+ {
+  "name": "Akrotiri",
+  "iso": "WSB"
+ },
+ {
+  "name": "Albania",
+  "iso": "ALB"
+ },
+ {
+  "name": "Algeria",
+  "iso": "DZA"
+ },
+ {
+  "name": "Andorra",
+  "iso": "AND"
+ },
+ {
+  "name": "Austria",
+  "iso": "AUT"
+ },
+ {
+  "name": "Bosnia and Herz.",
+  "iso": "BIH"
+ },
+ {
+  "name": "Bulgaria",
+  "iso": "BGR"
+ },
+ {
+  "name": "Croatia",
+  "iso": "HRV"
+ },
+ {
+  "name": "Cyprus",
+  "iso": "CYP"
+ },
+ {
+  "name": "Cyprus U.N. Buffer Zone",
+  "iso": "CNM"
+ },
+ {
+  "name": "Dhekelia",
+  "iso": "ESB"
+ },
+ {
+  "name": "Egypt",
+  "iso": "EGY"
+ },
+ {
+  "name": "France",
+  "iso": "FRA"
+ },
+ {
+  "name": "Georgia",
+  "iso": "GEO"
+ },
+ {
+  "name": "Germany",
+  "iso": "DEU"
+ },
+ {
+  "name": "Gibraltar",
+  "iso": "GIB"
+ },
+ {
+  "name": "Greece",
+  "iso": "GRC"
+ },
+ {
+  "name": "Hungary",
+  "iso": "HUN"
+ },
+ {
+  "name": "Iraq",
+  "iso": "IRQ"
+ },
+ {
+  "name": "Israel",
+  "iso": "ISR"
+ },
+ {
+  "name": "Italy",
+  "iso": "ITA"
+ },
+ {
+  "name": "Jordan",
+  "iso": "JOR"
+ },
+ {
+  "name": "Kosovo",
+  "iso": "KOS"
+ },
+ {
+  "name": "Lebanon",
+  "iso": "LBN"
+ },
+ {
+  "name": "Libya",
+  "iso": "LBY"
+ },
+ {
+  "name": "Liechtenstein",
+  "iso": "LIE"
+ },
+ {
+  "name": "Malta",
+  "iso": "MLT"
+ },
+ {
+  "name": "Moldova",
+  "iso": "MDA"
+ },
+ {
+  "name": "Monaco",
+  "iso": "MCO"
+ },
+ {
+  "name": "Montenegro",
+  "iso": "MNE"
+ },
+ {
+  "name": "Morocco",
+  "iso": "MAR"
+ },
+ {
+  "name": "N. Cyprus",
+  "iso": "CYN"
+ },
+ {
+  "name": "North Macedonia",
+  "iso": "MKD"
+ },
+ {
+  "name": "Palestine",
+  "iso": "PSX"
+ },
+ {
+  "name": "Portugal",
+  "iso": "PRT"
+ },
+ {
+  "name": "Romania",
+  "iso": "ROU"
+ },
+ {
+  "name": "Russia",
+  "iso": "RUS"
+ },
+ {
+  "name": "San Marino",
+  "iso": "SMR"
+ },
+ {
+  "name": "Saudi Arabia",
+  "iso": "SAU"
+ },
+ {
+  "name": "Serbia",
+  "iso": "SRB"
+ },
+ {
+  "name": "Slovenia",
+  "iso": "SVN"
+ },
+ {
+  "name": "Spain",
+  "iso": "ESP"
+ },
+ {
+  "name": "Switzerland",
+  "iso": "CHE"
+ },
+ {
+  "name": "Syria",
+  "iso": "SYR"
+ },
+ {
+  "name": "Tunisia",
+  "iso": "TUN"
+ },
+ {
+  "name": "Turkey",
+  "iso": "TUR"
+ },
+ {
+  "name": "Ukraine",
+  "iso": "UKR"
+ },
+ {
+  "name": "Vatican",
+  "iso": "VAT"
+ }
+]

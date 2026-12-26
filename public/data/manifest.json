@@ -1,0 +1,44 @@
+{
+ "source": "ARCO-OCEAN s3://ogs-arco-ocean/dataset/tres=1d/res=0p25/levels=10",
+ "vars": [
+  "uo",
+  "vo",
+  "usd",
+  "vsd",
+  "u10",
+  "v10"
+ ],
+ "scale": [
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.01,
+  0.01
+ ],
+ "lon0": -6.0,
+ "lat0": 30.0,
+ "step": 0.25,
+ "years": [
+  {
+   "year": 2017,
+   "file": "2017.ndf",
+   "day0": 8766,
+   "ndays": 365,
+   "bytes": 17220390,
+   "sha256": "c527697aa0d7314fd45ca60904651aff38c1af47a5d862deecd098a82e17c069",
+   "content_sha256": "34e2f9b12d0a25fdee54976ff9975be5a662d61a000d69519c5d9973c36512b3"
+  },
+  {
+   "year": 2018,
+   "file": "2018.ndf",
+   "day0": 9131,
+   "ndays": 365,
+   "bytes": 17258480,
+   "sha256": "3a943090c3543d232264ca2cda5ae906ff6d2cec1248f7585bebd77cc1bb584d",
+   "content_sha256": "99007558047963dedebb17bb4fc581ed89952a4e86f1e6f2d29beda1f22b507f"
+  }
+ ],
+ "nx": 193,
+ "ny": 69
+}

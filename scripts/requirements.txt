@@ -1,0 +1,15 @@
+# Versions used to build the shipped data (Python 3.13).
+aiohttp==3.14.5
+fsspec==2026.9.0
+lz4==4.4.5
+netCDF4==1.7.6
+numcodecs==0.17.1
+numpy==2.5.5
+pandas==3.1.2
+pyshp==3.2.0
+rasterio==1.5.2
+s3fs==2026.9.0
+scipy==1.18.1
+shapely==2.2.0
+xarray==2026.12.0
+zarr==3.4.2

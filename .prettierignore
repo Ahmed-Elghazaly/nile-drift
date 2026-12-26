@@ -1,0 +1,10 @@
+dist
+dist-artifact
+coverage
+node_modules
+test-results
+playwright-report
+public/data
+src/data/countries.json
+tests/fixtures
+docs/*.json

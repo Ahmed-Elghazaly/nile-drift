@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Message from the Nile</title>
+    <meta
+      name="claude:search"
+      content="An interactive map of the Mediterranean where you throw a message in a bottle off the Nile delta and watch real ocean currents, waves and winds carry it day by day. Hundreds of bottles spread out, wash up on coasts, and the page counts which countries they reach. A second mode replays real drifting buoys against the model. Ocean drift simulator, message in a bottle, sea current map."
+    />
+    <meta
+      name="description"
+      content="Throw a message in a bottle off the Nile delta and watch real ocean currents, waves and winds carry it across the Mediterranean."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <h1>Message from the Nile</h1>
+        <p class="lede">
+          Throw a bottle into the sea off the Nile delta and see where it goes. Every day of its trip uses the
+          real ocean currents, waves and winds of that day, from 1993 to 2021.
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap app">
+      <section class="stage" aria-label="Map">
+        <canvas
+          id="map"
+          tabindex="0"
+          aria-label="Map of the Mediterranean. Tap the sea to choose where to throw the bottles. Drag to move, pinch or scroll to zoom."
+        ></canvas>
+        <div class="map-top">
+          <div id="clock" class="chip" aria-live="polite">Loading the sea…</div>
+          <div class="map-buttons">
+            <button id="zoom-in" class="icon" aria-label="Zoom in">+</button>
+            <button id="zoom-out" class="icon" aria-label="Zoom out">−</button>
+            <button id="view-east" class="small">East</button>
+            <button id="view-all" class="small">Whole sea</button>
+            <label class="toggle small"><input id="streaks" type="checkbox" checked /> Currents</label>
+          </div>
+        </div>
+        <div class="map-bottom">
+          <button id="play" class="play" aria-label="Play" disabled>▶</button>
+          <input
+            id="time"
+            type="range"
+            min="0"
+            max="0"
+            value="0"
+            step="1"
+            aria-label="Day of the trip"
+            disabled
+          />
+          <select id="speed" aria-label="Playback speed">
+            <option value="2">2 days/s</option>
+            <option value="5" selected>5 days/s</option>
+            <option value="15">15 days/s</option>
+            <option value="40">40 days/s</option>
+          </select>
+        </div>
+        <div id="loading" class="loading" role="status">
+          <div class="bar"><span id="loading-bar"></span></div>
+          <p id="loading-text">Loading the coastlines…</p>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <div class="tabs" role="tablist">
+          <button role="tab" id="tab-bottles" aria-selected="true" aria-controls="pane-bottles">
+            Throw bottles
+          </button>
+          <button role="tab" id="tab-buoys" aria-selected="false" aria-controls="pane-buoys">
+            Check with real buoys
+          </button>
+        </div>
+
+        <div id="pane-bottles" role="tabpanel" aria-labelledby="tab-bottles">
+          <fieldset>
+            <legend>Where</legend>
+            <div class="seg" id="places"></div>
+            <p class="hint" id="where">Or tap anywhere on the sea.</p>
+          </fieldset>
+
+          <div class="row2">
+            <label>
+              <span>Throw it on</span>
+              <input id="date" type="date" />
+            </label>
+            <label>
+              <span>Follow it for</span>
+              <select id="days">
+                <option value="30">30 days</option>
+                <option value="60">60 days</option>
+                <option value="90" selected>90 days</option>
+                <option value="180">180 days</option>
+                <option value="365">1 year</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset>
+            <legend>What floats</legend>
+            <div id="kinds" class="kinds"></div>
+          </fieldset>
+
+          <div class="row2">
+            <label>
+              <span>How many bottles</span>
+              <select id="count">
+                <option value="100">100</option>
+                <option value="300" selected>300</option>
+                <option value="1000">1000</option>
+              </select>
+            </label>
+            <label>
+              <span>Random spread</span>
+              <select id="spread">
+                <option value="fitted" selected>Matched to buoys</option>
+                <option value="none">None</option>
+              </select>
+            </label>
+          </div>
+
+          <button id="run" class="primary" disabled>Throw the bottles</button>
+          <p id="status" class="status" aria-live="polite"></p>
+
+          <section id="results" class="results" hidden>
+            <h2 id="headline"></h2>
+            <p id="season" class="season" hidden></p>
+            <div id="bars" class="bars"></div>
+            <dl id="facts" class="facts"></dl>
+            <p id="best" class="best"></p>
+          </section>
+        </div>
+
+        <div id="pane-buoys" role="tabpanel" aria-labelledby="tab-buoys" hidden>
+          <p class="intro">
+            These are real drifting buoys of the NOAA Global Drifter Program. Pick one, and the model starts a
+            bottle at the buoy's first position and time and follows it for 10 days, without ever seeing where
+            the buoy went.
+          </p>
+          <label>
+            <span>Real buoy</span>
+            <select id="buoy"></select>
+          </label>
+          <button id="buoy-run" class="primary" disabled>Race the model against it</button>
+          <section id="buoy-results" class="results" hidden>
+            <h2 id="buoy-headline"></h2>
+            <table class="sep">
+              <thead>
+                <tr>
+                  <th>After</th>
+                  <th>Model missed by</th>
+                  <th>Buoy had moved</th>
+                </tr>
+              </thead>
+              <tbody id="buoy-rows"></tbody>
+            </table>
+            <p class="legend"><span class="sw real"></span> real buoy <span class="sw model"></span> model</p>
+          </section>
+        </div>
+      </aside>
+    </main>
+
+    <section class="wrap about" id="about">
+      <h2>How sure is this?</h2>
+      <div id="accuracy" class="accuracy"></div>
+      <div class="cols">
+        <div>
+          <h3>What moves a bottle</h3>
+          <p>
+            Three things push a floating bottle: the <b>ocean current</b> half a metre down, the slow drift
+            that <b>waves</b> give anything on the surface (Stokes drift), and the <b>wind</b> on the part
+            sticking out of the water. Each day of every trip uses that day's values from reanalyses, which
+            are the best reconstructions of the real ocean and weather, built from satellite and ship
+            measurements.
+          </p>
+        </div>
+        <div>
+          <h3>How it was checked</h3>
+          <p id="method"></p>
+        </div>
+        <div>
+          <h3>What it can't tell you</h3>
+          <p>
+            The data are daily averages on a 25 km grid, so eddies smaller than that, tides and the last few
+            hundred metres before the beach are missing. No real bottle was tested: the glass and plastic
+            settings come from the physics of floating objects. Coastlines are Natural Earth's, and a bottle
+            that touches land is counted as washed up there.
+          </p>
+        </div>
+      </div>
+      <p class="credits">
+        Data: ocean currents from GLORYS12 and waves from WAVERYS (E.U. Copernicus Marine Service), winds from
+        ERA5 (Copernicus Climate Change Service), all as packaged in ARCO-OCEAN by OGS (CC BY 4.0). Drifter
+        tracks: NOAA Global Drifter Program hourly dataset. Coastlines and borders: Natural Earth (public
+        domain).
+      </p>
+    </section>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
